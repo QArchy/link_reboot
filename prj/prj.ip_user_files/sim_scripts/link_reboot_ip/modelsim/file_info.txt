@@ -1,0 +1,3 @@
+link_reboot.v,verilog,xil_defaultlib,../../../../prj.gen/sources_1/ip/link_reboot_ip/src/link_reboot.v,
+link_reboot_ip.v,verilog,xil_defaultlib,../../../../prj.gen/sources_1/ip/link_reboot_ip/sim/link_reboot_ip.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v
